@@ -1,4 +1,4 @@
 ## Environments
 
-* [Sandbox environment](https://iris-sandbox.curationexperts.com) (unstable)
-* [Demo environment](https://iris-demo.curationexperts.com) (stable)
+* [Sandbox environment](http://iris-sandbox.curationexperts.com) (unstable)
+* [Demo environment](http://iris-demo.curationexperts.com) (stable)
